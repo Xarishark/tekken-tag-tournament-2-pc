@@ -25,12 +25,21 @@
     "keeps_copy": true
   },
   "start": {
-    "program": ["Tekken Tag Tournament 2.exe"]
+    "program": ["Tekken Tag Tournament 2.exe"],
+    "opens": "game"
   },
   "folders": {
     "game": [{ "path": "{install}/game" }]
   },
   "system": {
-    "windows": { "version": "10", "graphics": { "d3d11": "11_0" } }
+    "windows": {
+      "version": "10",
+      "graphics": { "d3d11": "11_0" },
+      "minimum": {
+        "os": "Windows 10 or 11, 64-bit",
+        "gpu": "Any DirectX 11 graphics card (on laptops, the port picks the dedicated one)",
+        "storage": "About 13 GB free"
+      }
+    }
   }
 }
